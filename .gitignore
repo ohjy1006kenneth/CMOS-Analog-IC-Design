@@ -1,0 +1,40 @@
+# Cadence lock and temporary files
+*.cdslck*
+*%
+*~
+*.bak
+*.tmp
+*.log
+*.log.*
+
+# Simulation outputs
+psf/
+simulation/
+*.raw
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Cadence temporary files
+*.cdslck*
+*%
+*~
+*.bak
+*.tmp
+*.log
+*.log.*
+psf/
+simulation/
+*.raw
+.DS_Store
+Thumbs.db
+
+# Cadence ADE generated run history
+**/maestro/history/
+
+# Generated ADE history and simulation databases
+history/
+maestro/results/
+*.rdb
+*.msg.db

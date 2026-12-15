@@ -1,0 +1,8 @@
+TDMCHECKPOINT="1.0"
+Project/tb_folded_cascode_cmrr type="cell"
+Project/tb_folded_cascode_ota type="cell"
+Project/tb_folded_cascode_psrr type="cell"
+Project/tb_folded_cascode_range type="cell"
+Project/tb_folded_cascode_slew type="cell"
+Project/tb_folded_cascode_stb type="cell"
+Project/tb_folded_cascode_swing type="cell"

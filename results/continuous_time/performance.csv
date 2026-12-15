@@ -1,0 +1,5 @@
+metric,unit,ideal,simulated
+passband_gain_at_1Hz,dB,4.00606,3.00569
+cutoff_3dB,Hz,1589.90,1394.97
+unity_gain_frequency,Hz,1766.06,1396.11
+rolloff_3_to_10kHz,dB/dec,-39.373,-39.949

@@ -1,0 +1,4 @@
+input_frequency_Hz,sideband,signed_output_frequency_Hz,absolute_output_frequency_Hz,conversion_gain_dB
+99000,-1,-1000,1000,1.79191
+101000,-1,1000,1000,1.79192
+105000,-1,5000,5000,-19.1085

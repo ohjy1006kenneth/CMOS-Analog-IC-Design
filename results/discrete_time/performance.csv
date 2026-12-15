@@ -1,0 +1,5 @@
+metric,unit,ideal,simulated_PAC_sideband_0
+passband_gain_at_1Hz,dB,3.00514,2.86653
+cutoff_3dB,Hz,1394.20,1390.14
+unity_gain_frequency,Hz,1395.03,1367.89
+rolloff_3_to_10kHz,dB/dec,-39.125,-39.2635

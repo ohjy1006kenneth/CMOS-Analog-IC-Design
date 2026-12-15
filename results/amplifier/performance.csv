@@ -1,0 +1,15 @@
+metric,unit,first_pass,optimized
+differential_gain_at_1Hz,dB,48.35,54.03
+unity_gain_bandwidth,MHz,2.681,2.689
+phase_margin,deg,89.50,88.38
+CMRR_at_1Hz,dB,77.10,80.09
+positive_PSRR_at_1Hz,dB,48.69,54.19
+supply_current,uA,25.34,22.90
+DC_power,uW,45.61,41.22
+output_noise_RMS_1_to_1600Hz,mV,34.06,33.14
+estimated_input_noise_RMS,uV,130.2,65.9
+nominal_input_offset,uV,171.1,64.59
+DC_tracking_lower_limit,V,0.338,0.308
+DC_tracking_upper_limit,V,1.354,1.365
+positive_pulse_slope,V/us,1.732,1.564
+negative_pulse_slope_magnitude,V/us,1.733,1.552

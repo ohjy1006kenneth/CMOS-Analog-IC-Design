@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<statedb ICVersion="IC23.1-64b.ISR11.29" modifiedTime="12/14/2026 21:55:09" version="5">active
+<statedb ICVersion="IC23.1-64b.ISR11.29" modifiedTime="12/14/2026 22:23:56" version="5">active
 	<Test Name="Project_tb_dt_lpf_1">
 		<component Name="adeInfo" Type="skillTable">adeinfo
 			<field Name="designInfo" Type="list">("Project" "tb_dt_lpf" "schematic" "spectre")</field>
@@ -182,7 +182,7 @@
 						<field Name="extrasampletimepoints" Type="list">nil</field>
 						<field Name="period" Type="string">""</field>
 						<field Name="fund" Type="string">"100k"</field>
-						<field Name="enable" Type="list">(t)</field>
+						<field Name="enable" Type="list">(nil)</field>
 					</partition>
 				</analysis>
 				<analysis Name="pss">
@@ -283,7 +283,7 @@
 						<field Name="ldp_centerFreq" Type="string">""</field>
 						<field Name="ldp_centerPower" Type="string">""</field>
 						<field Name="ldp_stopFreq" Type="string">""</field>
-						<field Name="enable" Type="list">(t)</field>
+						<field Name="enable" Type="list">(nil)</field>
 						<field Name="engine" Type="string">"Shooting"</field>
 						<field Name="flexbalance" Type="string">""</field>
 						<field Name="FBHeadListBox" Type="skillDpl">
@@ -697,7 +697,7 @@
 						<field Name="lwsizevalue" Type="string">""</field>
 						<field Name="ltotalsamplesvalue" Type="string">""</field>
 						<field Name="lpsdmaxfreqvalue" Type="string">""</field>
-						<field Name="enable" Type="list">(nil)</field>
+						<field Name="enable" Type="list">(t)</field>
 						<field Name="stop" Type="string">"10m"</field>
 						<field Name="calcStop" Type="string">""</field>
 						<field Name="errpreset" Type="string">"moderate"</field>
@@ -1050,7 +1050,7 @@
 						<field Name="areaTable" Type="list">nil</field>
 						<field Name="selectionDetail" Type="list">((color ("y2" "drawing")))</field>
 						<field Name="value" Type="list">nil</field>
-						<field Name="plot" Type="list">nil</field>
+						<field Name="plot" Type="symbol">t</field>
 						<field Name="save" Type="list">nil</field>
 						<field Name="march" Type="list">nil</field>
 						<field Name="implicit" Type="list">nil</field>
@@ -1089,7 +1089,7 @@
 						<field Name="areaTable" Type="list">nil</field>
 						<field Name="selectionDetail" Type="list">((color ("y3" "drawing")))</field>
 						<field Name="value" Type="list">nil</field>
-						<field Name="plot" Type="list">nil</field>
+						<field Name="plot" Type="symbol">t</field>
 						<field Name="save" Type="list">nil</field>
 						<field Name="march" Type="list">nil</field>
 						<field Name="implicit" Type="list">nil</field>
@@ -1128,7 +1128,7 @@
 						<field Name="areaTable" Type="list">nil</field>
 						<field Name="selectionDetail" Type="list">((color ("y4" "drawing")))</field>
 						<field Name="value" Type="list">nil</field>
-						<field Name="plot" Type="list">nil</field>
+						<field Name="plot" Type="symbol">t</field>
 						<field Name="save" Type="list">nil</field>
 						<field Name="march" Type="list">nil</field>
 						<field Name="implicit" Type="list">nil</field>
@@ -1167,7 +1167,7 @@
 						<field Name="areaTable" Type="list">nil</field>
 						<field Name="selectionDetail" Type="list">((color ("y5" "drawing")))</field>
 						<field Name="value" Type="list">nil</field>
-						<field Name="plot" Type="list">nil</field>
+						<field Name="plot" Type="symbol">t</field>
 						<field Name="save" Type="list">nil</field>
 						<field Name="march" Type="list">nil</field>
 						<field Name="implicit" Type="list">nil</field>
@@ -1206,7 +1206,7 @@
 						<field Name="areaTable" Type="list">nil</field>
 						<field Name="selectionDetail" Type="list">nil</field>
 						<field Name="value" Type="list">nil</field>
-						<field Name="plot" Type="symbol">t</field>
+						<field Name="plot" Type="list">nil</field>
 						<field Name="save" Type="list">nil</field>
 						<field Name="march" Type="list">nil</field>
 						<field Name="implicit" Type="list">nil</field>
@@ -1244,7 +1244,7 @@
 						<field Name="areaTable" Type="list">nil</field>
 						<field Name="selectionDetail" Type="list">nil</field>
 						<field Name="value" Type="list">nil</field>
-						<field Name="plot" Type="symbol">t</field>
+						<field Name="plot" Type="list">nil</field>
 						<field Name="save" Type="list">nil</field>
 						<field Name="march" Type="list">nil</field>
 						<field Name="implicit" Type="list">nil</field>
@@ -1282,7 +1282,7 @@
 						<field Name="areaTable" Type="list">nil</field>
 						<field Name="selectionDetail" Type="list">nil</field>
 						<field Name="value" Type="list">nil</field>
-						<field Name="plot" Type="symbol">t</field>
+						<field Name="plot" Type="list">nil</field>
 						<field Name="save" Type="list">nil</field>
 						<field Name="march" Type="list">nil</field>
 						<field Name="implicit" Type="list">nil</field>
@@ -1320,7 +1320,7 @@
 						<field Name="areaTable" Type="list">nil</field>
 						<field Name="selectionDetail" Type="list">nil</field>
 						<field Name="value" Type="list">nil</field>
-						<field Name="plot" Type="symbol">t</field>
+						<field Name="plot" Type="list">nil</field>
 						<field Name="save" Type="list">nil</field>
 						<field Name="march" Type="list">nil</field>
 						<field Name="implicit" Type="list">nil</field>
@@ -1358,7 +1358,7 @@
 						<field Name="areaTable" Type="list">nil</field>
 						<field Name="selectionDetail" Type="list">nil</field>
 						<field Name="value" Type="list">nil</field>
-						<field Name="plot" Type="symbol">t</field>
+						<field Name="plot" Type="list">nil</field>
 						<field Name="save" Type="list">nil</field>
 						<field Name="march" Type="list">nil</field>
 						<field Name="implicit" Type="list">nil</field>
@@ -1396,7 +1396,7 @@
 						<field Name="areaTable" Type="list">nil</field>
 						<field Name="selectionDetail" Type="list">nil</field>
 						<field Name="value" Type="list">nil</field>
-						<field Name="plot" Type="symbol">t</field>
+						<field Name="plot" Type="list">nil</field>
 						<field Name="save" Type="list">nil</field>
 						<field Name="march" Type="list">nil</field>
 						<field Name="implicit" Type="list">nil</field>
@@ -1412,44 +1412,6 @@
 						<field Name="inValidObject" Type="list">(nil "DT_Rolloff")</field>
 					</field>
 					<field Name="outputList_10" Type="defstruct">sevOutputStruct
-						<field Name="name" Type="string">"DT_Alias_Gain_dB"</field>
-						<field Name="expression" Type="list">db(vh('pac "/VOUT" '-1))</field>
-						<field Name="signal" Type="list">nil</field>
-						<field Name="scriptFile" Type="list">nil</field>
-						<field Name="type2" Type="list">nil</field>
-						<field Name="evalType" Type="list">nil</field>
-						<field Name="displayIt" Type="list">nil</field>
-						<field Name="internalName" Type="list">nil</field>
-						<field Name="masterName" Type="list">nil</field>
-						<field Name="masterScriptFile" Type="list">nil</field>
-						<field Name="saveScriptFile" Type="list">nil</field>
-						<field Name="updatedScriptFile" Type="list">nil</field>
-						<field Name="saveMasterScriptFile" Type="list">nil</field>
-						<field Name="isReferenced" Type="list">nil</field>
-						<field Name="lastEvalTime" Type="list">nil</field>
-						<field Name="origin" Type="list">nil</field>
-						<field Name="sweepSet" Type="list">nil</field>
-						<field Name="depList" Type="list">nil</field>
-						<field Name="type" Type="list">nil</field>
-						<field Name="areaTable" Type="list">nil</field>
-						<field Name="selectionDetail" Type="list">nil</field>
-						<field Name="value" Type="list">nil</field>
-						<field Name="plot" Type="symbol">t</field>
-						<field Name="save" Type="list">nil</field>
-						<field Name="march" Type="list">nil</field>
-						<field Name="implicit" Type="list">nil</field>
-						<field Name="index" Type="fixnum">11</field>
-						<field Name="timeStamp" Type="list">nil</field>
-						<field Name="graphType" Type="list">nil</field>
-						<field Name="yaxisLabel" Type="list">nil</field>
-						<field Name="label" Type="list">nil</field>
-						<field Name="yaxisUnit" Type="list">nil</field>
-						<field Name="waveSpec" Type="list">nil</field>
-						<field Name="uniqueName" Type="string">"DT_Alias_Gain_dB"</field>
-						<field Name="origExprBldrExpression" Type="list">nil</field>
-						<field Name="inValidObject" Type="list">(nil "DT_Alias_Gain_dB")</field>
-					</field>
-					<field Name="outputList_11" Type="defstruct">sevOutputStruct
 						<field Name="name" Type="string">"DT_Alias_99k"</field>
 						<field Name="expression" Type="list">value(db(vh('pac "/VOUT" '-1)) 99000)</field>
 						<field Name="signal" Type="list">nil</field>
@@ -1472,11 +1434,11 @@
 						<field Name="areaTable" Type="list">nil</field>
 						<field Name="selectionDetail" Type="list">nil</field>
 						<field Name="value" Type="list">nil</field>
-						<field Name="plot" Type="symbol">t</field>
+						<field Name="plot" Type="list">nil</field>
 						<field Name="save" Type="list">nil</field>
 						<field Name="march" Type="list">nil</field>
 						<field Name="implicit" Type="list">nil</field>
-						<field Name="index" Type="fixnum">12</field>
+						<field Name="index" Type="fixnum">11</field>
 						<field Name="timeStamp" Type="list">nil</field>
 						<field Name="graphType" Type="list">nil</field>
 						<field Name="yaxisLabel" Type="list">nil</field>
@@ -1487,7 +1449,7 @@
 						<field Name="origExprBldrExpression" Type="list">nil</field>
 						<field Name="inValidObject" Type="list">(nil "DT_Alias_99k")</field>
 					</field>
-					<field Name="outputList_12" Type="defstruct">sevOutputStruct
+					<field Name="outputList_11" Type="defstruct">sevOutputStruct
 						<field Name="name" Type="string">"DT_Alias_101k"</field>
 						<field Name="expression" Type="list">value(db(vh('pac "/VOUT" '-1)) 101000)</field>
 						<field Name="signal" Type="list">nil</field>
@@ -1510,11 +1472,11 @@
 						<field Name="areaTable" Type="list">nil</field>
 						<field Name="selectionDetail" Type="list">nil</field>
 						<field Name="value" Type="list">nil</field>
-						<field Name="plot" Type="symbol">t</field>
+						<field Name="plot" Type="list">nil</field>
 						<field Name="save" Type="list">nil</field>
 						<field Name="march" Type="list">nil</field>
 						<field Name="implicit" Type="list">nil</field>
-						<field Name="index" Type="fixnum">13</field>
+						<field Name="index" Type="fixnum">12</field>
 						<field Name="timeStamp" Type="list">nil</field>
 						<field Name="graphType" Type="list">nil</field>
 						<field Name="yaxisLabel" Type="list">nil</field>
@@ -1525,7 +1487,7 @@
 						<field Name="origExprBldrExpression" Type="list">nil</field>
 						<field Name="inValidObject" Type="list">(nil "DT_Alias_101k")</field>
 					</field>
-					<field Name="outputList_13" Type="defstruct">sevOutputStruct
+					<field Name="outputList_12" Type="defstruct">sevOutputStruct
 						<field Name="name" Type="string">"DT_Alias_105k"</field>
 						<field Name="expression" Type="list">value(db(vh('pac "/VOUT" '-1)) 105000)</field>
 						<field Name="signal" Type="list">nil</field>
@@ -1548,6 +1510,44 @@
 						<field Name="areaTable" Type="list">nil</field>
 						<field Name="selectionDetail" Type="list">nil</field>
 						<field Name="value" Type="list">nil</field>
+						<field Name="plot" Type="list">nil</field>
+						<field Name="save" Type="list">nil</field>
+						<field Name="march" Type="list">nil</field>
+						<field Name="implicit" Type="list">nil</field>
+						<field Name="index" Type="fixnum">13</field>
+						<field Name="timeStamp" Type="list">nil</field>
+						<field Name="graphType" Type="list">nil</field>
+						<field Name="yaxisLabel" Type="list">nil</field>
+						<field Name="label" Type="list">nil</field>
+						<field Name="yaxisUnit" Type="list">nil</field>
+						<field Name="waveSpec" Type="list">nil</field>
+						<field Name="uniqueName" Type="string">"DT_Alias_105k"</field>
+						<field Name="origExprBldrExpression" Type="list">nil</field>
+						<field Name="inValidObject" Type="list">(nil "DT_Alias_105k")</field>
+					</field>
+					<field Name="outputList_13" Type="defstruct">sevOutputStruct
+						<field Name="name" Type="string">"PHI1B"</field>
+						<field Name="expression" Type="list">nil</field>
+						<field Name="signal" Type="string">"/PHI2B"</field>
+						<field Name="scriptFile" Type="list">nil</field>
+						<field Name="type2" Type="list">nil</field>
+						<field Name="evalType" Type="list">nil</field>
+						<field Name="displayIt" Type="list">nil</field>
+						<field Name="internalName" Type="list">nil</field>
+						<field Name="masterName" Type="list">nil</field>
+						<field Name="masterScriptFile" Type="list">nil</field>
+						<field Name="saveScriptFile" Type="list">nil</field>
+						<field Name="updatedScriptFile" Type="list">nil</field>
+						<field Name="saveMasterScriptFile" Type="list">nil</field>
+						<field Name="isReferenced" Type="list">nil</field>
+						<field Name="lastEvalTime" Type="list">nil</field>
+						<field Name="origin" Type="list">nil</field>
+						<field Name="sweepSet" Type="list">nil</field>
+						<field Name="depList" Type="list">nil</field>
+						<field Name="type" Type="symbol">net</field>
+						<field Name="areaTable" Type="list">nil</field>
+						<field Name="selectionDetail" Type="list">((color ("y6" "drawing")))</field>
+						<field Name="value" Type="list">nil</field>
 						<field Name="plot" Type="symbol">t</field>
 						<field Name="save" Type="list">nil</field>
 						<field Name="march" Type="list">nil</field>
@@ -1559,9 +1559,49 @@
 						<field Name="label" Type="list">nil</field>
 						<field Name="yaxisUnit" Type="list">nil</field>
 						<field Name="waveSpec" Type="list">nil</field>
-						<field Name="uniqueName" Type="string">"DT_Alias_105k"</field>
+						<field Name="uniqueName" Type="string">"PHI1B"</field>
 						<field Name="origExprBldrExpression" Type="list">nil</field>
-						<field Name="inValidObject" Type="list">(nil "DT_Alias_105k")</field>
+						<field Name="inValidObject" Type="list">nil</field>
+						<field Name="inLastSet" Type="list">nil</field>
+					</field>
+					<field Name="outputList_14" Type="defstruct">sevOutputStruct
+						<field Name="name" Type="string">"PHI2B"</field>
+						<field Name="expression" Type="list">nil</field>
+						<field Name="signal" Type="string">"/PHI1B"</field>
+						<field Name="scriptFile" Type="list">nil</field>
+						<field Name="type2" Type="list">nil</field>
+						<field Name="evalType" Type="list">nil</field>
+						<field Name="displayIt" Type="list">nil</field>
+						<field Name="internalName" Type="list">nil</field>
+						<field Name="masterName" Type="list">nil</field>
+						<field Name="masterScriptFile" Type="list">nil</field>
+						<field Name="saveScriptFile" Type="list">nil</field>
+						<field Name="updatedScriptFile" Type="list">nil</field>
+						<field Name="saveMasterScriptFile" Type="list">nil</field>
+						<field Name="isReferenced" Type="list">nil</field>
+						<field Name="lastEvalTime" Type="list">nil</field>
+						<field Name="origin" Type="list">nil</field>
+						<field Name="sweepSet" Type="list">nil</field>
+						<field Name="depList" Type="list">nil</field>
+						<field Name="type" Type="symbol">net</field>
+						<field Name="areaTable" Type="list">nil</field>
+						<field Name="selectionDetail" Type="list">((color ("y7" "drawing")))</field>
+						<field Name="value" Type="list">nil</field>
+						<field Name="plot" Type="symbol">t</field>
+						<field Name="save" Type="list">nil</field>
+						<field Name="march" Type="list">nil</field>
+						<field Name="implicit" Type="list">nil</field>
+						<field Name="index" Type="fixnum">15</field>
+						<field Name="timeStamp" Type="list">nil</field>
+						<field Name="graphType" Type="list">nil</field>
+						<field Name="yaxisLabel" Type="list">nil</field>
+						<field Name="label" Type="list">nil</field>
+						<field Name="yaxisUnit" Type="list">nil</field>
+						<field Name="waveSpec" Type="list">nil</field>
+						<field Name="uniqueName" Type="string">"PHI2B"</field>
+						<field Name="origExprBldrExpression" Type="list">nil</field>
+						<field Name="inValidObject" Type="list">nil</field>
+						<field Name="inLastSet" Type="list">nil</field>
 					</field>
 				</field>
 			</partition>
@@ -1575,7 +1615,7 @@
 				<field Name="opRegion" Type="list">nil</field>
 			</partition>
 		</component>
-		<component Name="paramSetup" Type="skillTable">uniqueExprTable</component>
+		<component Name="paramSetup" Type="skillTable">expr</component>
 		<component Name="relxOptions" Type="skillTable">asiEnvSaveTable
 			<partition Name="relxOpts">
 				<field Name="enableSelfheating" Type="list">nil</field>
@@ -1939,34 +1979,34 @@
 				<field Name="noiseEnableAll" Type="list">nil</field>
 				<field Name="pzDisableAll" Type="list">nil</field>
 				<field Name="warn" Type="string">""</field>
-				<field Name="pzSeverity" Type="string">""</field>
+				<field Name="pzSeverity" Type="string">"None"</field>
 				<field Name="tmevthmod" Type="string">""</field>
 				<field Name="try_fast_op" Type="string">""</field>
-				<field Name="dcSeverity" Type="string">""</field>
+				<field Name="dcSeverity" Type="string">"None"</field>
 				<field Name="generalnoiseinst" Type="list">nil</field>
 				<field Name="tranFilterExtreme" Type="list">nil</field>
 				<field Name="dcEnableAll" Type="list">nil</field>
 				<field Name="ivth_vdsmin" Type="string">""</field>
 				<field Name="error" Type="string">""</field>
 				<field Name="convdbg" Type="string">""</field>
-				<field Name="noiseSeverity" Type="string">""</field>
+				<field Name="noiseSeverity" Type="string">"None"</field>
 				<field Name="vdsatmod" Type="string">""</field>
 				<field Name="spDisableAll" Type="list">nil</field>
 				<field Name="note" Type="string">""</field>
 				<field Name="nthreads" Type="string">""</field>
 				<field Name="tempeffects" Type="string">""</field>
-				<field Name="spSeverity" Type="string">""</field>
+				<field Name="spSeverity" Type="string">"None"</field>
 				<field Name="iabstol" Type="string">"1e-12"</field>
 				<field Name="vthmod" Type="string">""</field>
 				<field Name="spEnableAll" Type="list">nil</field>
-				<field Name="tranSeverity" Type="string">""</field>
+				<field Name="tranSeverity" Type="string">"None"</field>
 				<field Name="tranDisableAll" Type="list">nil</field>
 				<field Name="dptran_gmethod" Type="string">""</field>
 				<field Name="tranEnableAll" Type="list">nil</field>
 				<field Name="ivthl" Type="string">""</field>
 				<field Name="tranStopTime" Type="string">""</field>
 				<field Name="ivthw" Type="string">""</field>
-				<field Name="acSeverity" Type="string">""</field>
+				<field Name="acSeverity" Type="string">"None"</field>
 				<field Name="tranFilterNone" Type="list">nil</field>
 				<field Name="noiseOnType" Type="list">(nil nil nil nil nil)</field>
 				<field Name="acEnableAll" Type="list">nil</field>
@@ -1994,7 +2034,7 @@
 				<field Name="nportbbsfittedfiledir" Type="string">""</field>
 				<field Name="residualtol" Type="string">""</field>
 				<field Name="sensfile" Type="string">"../psf/sens.output"</field>
-				<field Name="dcOpSeverity" Type="string">""</field>
+				<field Name="dcOpSeverity" Type="string">"None"</field>
 			</partition>
 		</component>
 		<component Name="subckts" Type="skillTable">subckt

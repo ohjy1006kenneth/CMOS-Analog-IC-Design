@@ -48,12 +48,12 @@ Both filters achieve a cutoff near 1.4 kHz, with a mismatch of only **0.346%** a
 
 ## Repository Structure
 
-| Folder | Contents |
+| Path | Contents |
 | --- | --- |
 | [cadence/](cadence/) | Native circuit designs and editable simulation setups |
 | [schematics/](schematics/) | Circuit diagrams and transistor-level schematics |
 | [testbenches/](testbenches/) | Simulation testbench screenshots |
 | [results/](results/) | Simulation plots and numerical performance data |
-| `Report.pdf` | Complete technical report (PDF, to be uploaded at the repository root) |
+| [Report.pdf](Report.pdf) | Complete technical report |
 
 **Design tools:** Cadence Virtuoso, Spectre, GPDK045.
